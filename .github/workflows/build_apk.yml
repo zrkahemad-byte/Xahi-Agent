@@ -21,12 +21,10 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.24.0'
           channel: 'stable'
 
       - name: Create Android Project Files
         run: flutter create --project-name xahi_agent --platforms=android .
-        
 
       - name: Get Packages
         run: flutter pub get
