@@ -25,7 +25,8 @@ jobs:
           channel: 'stable'
 
       - name: Create Android Project Files
-        run: flutter create --platforms=android .
+        run: flutter create --project-name xahi_agent --platforms=android .
+        
 
       - name: Get Packages
         run: flutter pub get
